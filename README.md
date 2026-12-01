@@ -160,3 +160,7 @@ Authorization: Bearer <access-токен>
 GET /api/v1/follow/?search=username
 Authorization: Bearer <access-токен>
 ```
+
+### Автор
+
+Shilo Grisha
